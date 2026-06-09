@@ -1,0 +1,4 @@
+/* shared reset — page-level styles live in styles/landing.css and styles/analyse.css */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { -webkit-font-smoothing: antialiased; }
+#root { width: 100%; max-width: 100%; border: none; text-align: left; }
