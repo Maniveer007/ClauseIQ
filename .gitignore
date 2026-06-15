@@ -1,6 +1,7 @@
 # Backend
 backend/.env
 backend/tmp/
+backend/backend
 
 # Frontend
 frontend/node_modules/
